@@ -1,6 +1,6 @@
 # Hey, I'm Jack
 
-Statistical Data Science at UConn, focused on finance. I build AI agents, sports models and the occasional game. Joining JPMorgan Chase as a Product Track summer analyst in 2027.
+Statistical Data Science at UConn, focused on finance. I build AI agents, sports models and the occasional game.
 
 ## Projects
 
